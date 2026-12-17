@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 280">
+<rect width="500" height="280" rx="12" fill="#e6f2f4"/>
+<rect x="120" y="35" width="260" height="175" rx="12" fill="#fff" stroke="#14566b" stroke-width="7"/>
+<rect x="140" y="55" width="220" height="130" rx="5" fill="#17394a"/>
+<path d="M155 120h35l18-28 24 60 26-45 18 13h25l20-27 20 42h10" fill="none" stroke="#6bd2bd" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 210v30m-55 0h110" stroke="#14566b" stroke-width="10" stroke-linecap="round"/>
+<text x="250" y="265" text-anchor="middle" font-family="Arial" font-size="15" fill="#14566b">HEALTH MONITOR</text>
+</svg>

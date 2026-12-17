@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BioTech Hub - About</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>BioTech Hub</h1>
+    <nav>
+      <button id="menu-button" type="button">Menu</button>
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="welcome">
+      <h2>About Biomedical Engineering</h2>
+      <p>Biomedical engineering applies engineering ideas to biology and medicine.</p>
+    </section>
+    <section class="content-section">
+      <h2>Why is it important?</h2>
+      <p>It helps healthcare workers diagnose and treat illnesses. It also helps people who need support from medical devices and artificial limbs.</p>
+      <h2>Some areas of the field</h2>
+      <ul>
+        <li><strong>Biomechanics:</strong> studying movement and forces acting on the body.</li>
+        <li><strong>Biomaterials:</strong> studying materials that can be used safely in the body.</li>
+        <li><strong>Medical devices:</strong> designing equipment used in healthcare.</li>
+      </ul>
+    </section>
+    <section class="content-section" id="contact">
+      <h2>Contact us</h2>
+      <p>Complete the form below to practise sending an enquiry.</p>
+      <form id="contact-form">
+        <label for="name">Full name:</label>
+        <input type="text" id="name" name="name">
+        <label for="email">Email address:</label>
+        <input type="email" id="email" name="email" placeholder="username@st.knust.edu.gh" required>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <button type="submit">Submit</button>
+        <p id="form-message" aria-live="polite"></p>
+      </form>
+      <p class="small-note">This is a practice form. It checks the information in the browser but does not send an email.</p>
+    </section>
+  </main>
+  <footer><p>&copy; <span id="year"></span> BioTech Hub | Student project</p></footer>
+</body>
+</html>
